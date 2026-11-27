@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Suha · Astronaut Health Console</title>
+  <meta name="description" content="Suha: prototype astronaut health monitoring app: physical health, sleep and fatigue, and mental wellbeing. All data is simulated.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#120E2E">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+</head>
+<body>
+  <!-- The whole app is drawn inside this div by js/app.js -->
+  <div id="app"></div>
+
+  <!-- Order matters: data first, then logic, then charts, then the UI that uses them -->
+  <script src="js/data.js"></script>
+  <script src="js/logic.js"></script>
+  <script src="js/charts.js"></script>
+  <script src="js/art.js"></script>
+  <script src="js/agent.js"></script>
+  <script src="js/features.js"></script>
+  <script src="js/i18n-ar.js"></script>
+  <script src="js/academy.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
